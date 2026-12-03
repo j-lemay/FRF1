@@ -1,0 +1,150 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{setspace}
+
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage{amssymb}
+
+\setlength{\parindent}{0pt}
+\onehalfspacing
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\arrayrulewidth}{0.4pt}
+\onehalfspacing
+
+\newtcolorbox{cible}[1]{
+  colback=white, colframe=black, boxrule=0.6pt, arc=0pt,
+  left=4mm, right=4mm, top=2mm, bottom=2mm,
+  fonttitle=\bfseries, coltitle=black,
+  before upper={\textbf{#1}\par\smallskip}
+}
+
+\begin{document}
+
+
+    \noindent\textbf{Nom de l’élève : }\rule{10cm}{0.4pt}\par
+    \vspace{1cm}
+
+    {\centering\large\bfseries Choix des cadeaux\par}
+    \vspace{1cm}
+
+    \noindent    \textbf{Tâche:}
+
+    Tu as besoin d'acheter des cadeaux pour ton frère et ta soeur.\\
+
+    Il faut dépenser entre 30\$ et 35\$ pour chacun d'eux et tu ne peux pas répéter les mêmes produits.\\
+
+    Choisis des cadeaux de la liste ci-dessous :
+
+\vspace{1cm}
+
+	\hbox to \textwidth{%
+		\vbox to .60\textheight{%
+			\hsize=.55\textwidth
+			\vbox to .15\textheight{%
+        \hsize=.55\textwidth
+        \vfil
+        \noindent\raggedright
+        \textbf{Étape 1} 
+
+        \vspace{0.4cm}
+        Choisis les cadeaux parmi les produits en respectant les conditions. Calcule le prix total (sans les taxes).
+        \par\vfil
+    }%
+    \vbox to .15\textheight{%
+        \hsize=.55\textwidth
+        \vfil
+        \noindent\raggedright\textbf{Étape 2} 
+
+        \vspace{0.4cm}
+        Le caissier t'informe qu'il y a un rabais de 5\%. Calcule le prix total après le rabais. 
+       \par\vfil
+    }%
+    \vbox to .15\textheight{%
+        \hsize=.55\textwidth
+        \vfil
+        \noindent\raggedright\textbf{Étape 3} 
+
+
+        \vspace{0.4cm}
+        Calcule le prix total incluant les taxes (15\%).
+        \par\vfil
+    }%
+    \vbox to .15\textheight{%
+        \hsize=.55\textwidth
+        \vfil
+        \noindent\raggedright\textbf{Étape 4} 
+        
+        
+        \vspace{0.4cm}
+        Tes parents décident de te rembourser $\dfrac{2}{3}$ du prix total. Combien d'argent te donnent-ils? Arrondi le montant au sous près (0,01\$).
+        \par\vfil
+    }%
+		}%
+		\vbox to .60\textheight{%
+			\hsize=.45\textwidth
+			\vfil
+			\centering
+			\begin{tabular}{|>{\centering\arraybackslash}m{3.5cm}|>{\centering\arraybackslash}m{2cm}|}\hline
+                \rule[-.2cm]{0pt}{.8cm}\textbf{Produit}     & \textbf{Prix} \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Savon               & 1,79\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Boucles d'oreilles  & 15,99\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Chocolats           & 11,89\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Carte-cadeau        & 10,00\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Bonbons             & 2,25\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Livre               & 10,49\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Chapeau             & 16,95\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Jouet               & 7,95\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} T-Shirt             & 17,99\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Plante              & 8,90\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Fleurs              & 13,49\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Lego                & 24,99\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Poupée              & 9,97\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Jeu de cartes       & 3,85\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Horloge             & 18,25\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Tasse               & 4,75\$ \\ \hline
+                \rule[-.2cm]{0pt}{.8cm} Crayons             & 3,99\$ \\ \hline
+            \end{tabular}
+			\vfil
+		}%
+	}%
+
+    \newpage     
+    
+    \noindent\textbf{Nom de l’élève : }\rule{10cm}{0.4pt}\par
+ 
+
+    \newpage
+
+    \noindent\textbf{Nom de l’élève : }\rule{10cm}{0.4pt}\par
+    \vspace{1cm}
+
+    \begin{cible}{Étape 1: Prix total des cadeaux (sans les taxes) : }
+        \vspace{3.5cm}
+    \end{cible}
+
+     \begin{cible}{Étape 2: Prix total après le rabais : }
+        \vspace{3.5cm}
+    \end{cible}
+
+     \begin{cible}{Étape 3: Prix total après les taxes : }
+        \vspace{3.5cm}
+    \end{cible}
+
+     \begin{cible}{Étape 4: Montant (\$) donné par tes parents}
+        \vspace{3.5cm}
+    \end{cible}
+\end{document}

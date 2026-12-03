@@ -1,0 +1,210 @@
+\documentclass[tikz, border=10pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage{siunitx}
+
+\usetikzlibrary{calc}
+\usetikzlibrary{decorations.markings}
+
+\begin{document}
+
+\begin{tikzpicture}[
+    % Style pour ajouter une barre simple au milieu de chaque côté
+    congruence/.style={
+        postaction={decorate},
+        decoration={
+            markings,
+            mark=at position 0.5 with {
+                \draw[thick] (0pt,-4pt) -- (0pt,4pt);
+            }
+        }
+    }
+]
+
+    % Définition de la longueur visuelle du côté (en cm)
+    \def\cote{4}
+    % Taille des petits carrés d'angle droit
+    \def\angle{0.35}
+
+    % Tracé des quatre côtés avec la marque de congruence simple
+    \draw[thick, congruence] (0,0) -- (\cote,0) node[midway, below=6pt] {\qty{10}{\centi\meter}};
+    \draw[thick, congruence] (\cote,0) -- (\cote,\cote);
+    \draw[thick, congruence] (\cote,\cote) -- (0,\cote);
+    \draw[thick, congruence] (0,\cote) -- (0,0);
+
+    % Symboles d'angle droit aux 4 coins
+    \draw (\angle,0) -- (\angle,\angle) -- (0,\angle); % Bas-gauche
+    \draw (\cote-\angle,0) -- (\cote-\angle,\angle) -- (\cote,\angle); % Bas-droite
+    \draw (\cote,\cote-\angle) -- (\cote-\angle,\cote-\angle) -- (\cote-\angle,\cote); % Haut-droite
+    \draw (0,\cote-\angle) -- (\angle,\cote-\angle) -- (\angle,\cote); % Haut-gauche
+
+\end{tikzpicture}
+
+\begin{tikzpicture}[
+    % Style pour ajouter une barre simple au milieu de chaque côté
+    congruence/.style={
+        postaction={decorate},
+        decoration={
+            markings,
+            mark=at position 0.5 with {
+                \draw[thick] (0pt,-4pt) -- (0pt,4pt);
+            }
+        }
+    }
+]
+
+    % Définition de la longueur visuelle du côté (en cm)
+    \def\cote{4}
+    % Taille des petits carrés d'angle droit
+    \def\angle{0.35}
+
+    % Tracé des quatre côtés avec la marque de congruence simple
+    \draw[thick, congruence] (0,0) -- (\cote,0) node[midway, below=6pt] {?};
+    \draw[thick, congruence] (\cote,0) -- (\cote,\cote);
+    \draw[thick, congruence] (\cote,\cote) -- (0,\cote);
+    \draw[thick, congruence] (0,\cote) -- (0,0);
+
+    % Symboles d'angle droit aux 4 coins
+    \draw (\angle,0) -- (\angle,\angle) -- (0,\angle); % Bas-gauche
+    \draw (\cote-\angle,0) -- (\cote-\angle,\angle) -- (\cote,\angle); % Bas-droite
+    \draw (\cote,\cote-\angle) -- (\cote-\angle,\cote-\angle) -- (\cote-\angle,\cote); % Haut-droite
+    \draw (0,\cote-\angle) -- (\angle,\cote-\angle) -- (\angle,\cote); % Haut-gauche
+
+\end{tikzpicture}
+
+
+\begin{tikzpicture}
+
+    % Facteur d'échelle (10 mm = 5 cm à l'écran pour une bonne lisibilité)
+    \def\echelle{0.5}
+    
+    % Coordonnées des sommets (base de 10 mm, côté gauche de 6 mm, côté droit de 7 mm)
+    \coordinate (A) at (0, 0);
+    \coordinate (B) at ({10*\echelle}, 0);
+    % Position exacte du sommet C calculée par géométrie (x = 4.35 mm, y = 4.13 mm)
+    \coordinate (C) at ({4.35*\echelle}, {4.13*\echelle});
+    
+    % Pied de la hauteur sur la base [AB]
+    \coordinate (H) at ($(A)!(C)!(B)$);
+
+    % Tracé des trois côtés avec leurs mesures
+    \draw[thick] (A) -- (B) node[midway, below=5pt] {\qty{10}{\milli\meter}};
+    \draw[thick] (B) -- (C) node[midway, above right=2pt] {\qty{7}{\milli\meter}};
+    \draw[thick] (C) -- (A) node[midway, above left=2pt] {\qty{6}{\milli\meter}};
+
+    % Tracé de la hauteur en pointillés avec sa mesure
+    \draw[dashed, thick] (C) -- (H) node[midway, right=4pt] {\qty{4}{\milli\meter}};
+
+    % Symbole d'angle droit au pied de la hauteur
+    \def\angle{0.25}
+    \draw ($(H)+(\angle,0)$) -- ($(H)+(\angle,\angle)$) -- ($(H)+(0,\angle)$);
+
+\end{tikzpicture}
+
+\begin{tikzpicture}[
+    % Une barre pour les grands côtés (5 cm)
+    cong1/.style={
+        postaction={decorate},
+        decoration={
+            markings,
+            mark=at position 0.5 with {
+                \draw[thick] (0pt,-4pt) -- (0pt,4pt);
+            }
+        }
+    },
+    % Deux barres pour les petits côtés (2 cm)
+    cong2/.style={
+        postaction={decorate},
+        decoration={
+            markings,
+            mark=at position 0.5 with {
+                \draw[thick] (-1.5pt,-4pt) -- (-1.5pt,4pt);
+                \draw[thick] (1.5pt,-4pt) -- (1.5pt,4pt);
+            }
+        }
+    }
+]
+
+    % Facteur d'échelle (1 = taille réelle en cm)
+    \def\echelle{1.2}
+
+    % Décalage horizontal calculé par Pythagore : sqrt(2^2 - 1.8^2) = 0.8718 cm
+    \def\dx{0.8718}
+
+    % Coordonnées des 4 sommets
+    \coordinate (A) at (0, 0);
+    \coordinate (B) at ({4*\echelle}, 0);
+    \coordinate (C) at ({(4+\dx)*\echelle}, {1.8*\echelle});
+    \coordinate (D) at ({\dx*\echelle}, {1.8*\echelle});
+
+    % Pied de la hauteur abaissée depuis D sur [AB]
+    \coordinate (H) at ({\dx*\echelle}, 0);
+
+    % Tracé des 4 côtés avec leurs marques de congruence et mesures
+    \draw[thick, cong1] (A) -- (B) node[midway, below=6pt] {\qty{4}{\centi\meter}};
+    \draw[thick, cong2] (B) -- (C) node[midway, right=6pt] {\qty{2}{\centi\meter}};
+    \draw[thick, cong1] (C) -- (D);
+    \draw[thick, cong2] (D) -- (A);
+
+    % Tracé de la hauteur en pointillés avec sa mesure
+    \draw[dashed, thick] (D) -- (H) node[midway, right=4pt] {\qty{1.8}{\centi\meter}};
+
+    % Symbole d'angle droit au pied de la hauteur
+    \def\angle{0.25}
+    \draw ($(H)+(\angle,0)$) -- ($(H)+(\angle,\angle)$) -- ($(H)+(0,\angle)$);
+
+\end{tikzpicture}
+
+\begin{tikzpicture}
+
+    % Facteur d'échelle (1 = taille réelle en cm)
+    \def\echelle{1}
+
+    % Coordonnées des 3 sommets (angle droit en bas à gauche)
+    \coordinate (A) at (0, 0);
+    \coordinate (B) at ({4*\echelle}, 0);
+    \coordinate (C) at (0, {3*\echelle});
+
+    % Tracé des trois côtés avec les mesures et le point d'interrogation
+    \draw[thick] (A) -- (B) node[midway, below=6pt] {\qty{4}{\centi\meter}};
+    \draw[thick] (A) -- (C) node[midway, left=6pt] {\qty{3}{\centi\meter}};
+    \draw[thick] (B) -- (C) node[midway, above right=4pt] {\textbf{?}};
+
+    % Symbole d'angle droit au sommet A
+    \def\angle{0.35}
+    \draw (\angle,0) -- (\angle,\angle) -- (0,\angle);
+
+\end{tikzpicture}
+
+\begin{tikzpicture}[
+    % Style pour ajouter une barre simple au milieu des deux côtés isocèles
+    congruence/.style={
+        postaction={decorate},
+        decoration={
+            markings,
+            mark=at position 0.5 with {
+                \draw[thick] (0pt,-4pt) -- (0pt,4pt);
+            }
+        }
+    }
+]
+
+    % Dimensions visuelles en cm (agrandies pour la lisibilité du texte autour des 3 mm)
+    \def\base{3}
+    \def\hauteur{4}
+
+    % Coordonnées des 3 sommets
+    \coordinate (A) at (0, 0);
+    \coordinate (B) at (\base, 0);
+    \coordinate (C) at ({\base/2}, \hauteur);
+
+    % Tracé de la base avec sa mesure
+    \draw[thick] (A) -- (B) node[midway, below=6pt] {\qty{3}{\milli\meter}};
+
+    % Tracé des deux côtés isocèles avec les marques de congruence et le ?
+    \draw[thick, congruence] (A) -- (C) node[midway, above left=4pt] {\textbf{?}};
+    \draw[thick, congruence] (C) -- (B) node[midway, above right=4pt] {\textbf{?}};
+
+\end{tikzpicture}
+
+\end{document}
+

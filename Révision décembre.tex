@@ -1,0 +1,156 @@
+\documentclass[12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{tikz}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newcommand{\exercice}[1]{%
+	\item #1\par\vspace{1.4cm}%
+}
+
+\newcommand{\exercicelong}[1]{%
+	\item #1\par\vspace{4cm}%
+}
+
+
+\newcommand{\blocSujet}[2]{%
+	\section*{#1}%
+	\begin{enumerate}[label=\textbf{\arabic*.}, itemsep=0.8em]
+		#2
+	\end{enumerate}
+}
+
+\begin{document}
+
+\begin{center}
+	{\LARGE\bfseries Révision de mathématiques — secondaire 1}\par
+	\vspace{0.4em}
+	Nom : \rule{7cm}{0.4pt}\hfill Date : \rule{3cm}{0.4pt}
+\end{center}
+
+
+\blocSujet{Représenter, lire et écrire des nombres entiers}{
+	\exercice{Écris en chiffres : \emph{deux millions trois cent vingt-cinq mille quatre cent huit}.}
+    \exercice{Écris en chiffres : \emph{cinq cent mille cent deux}.}
+
+	\exercice{Écris en lettres le nombre 217\,536.}
+	\exercice{Écris en lettres le nombre 11\,043.}
+
+	\exercice{Décompose le nombre 508\,306}
+	\exercice{Décompose le nombre 15\,204\,000}
+	
+	\exercice{Quelle est la valeur du chiffre 7 dans le nombre \(7\,452\,189\) ?}
+	\exercice{Quelle est la valeur du chiffre 7 dans le nombre \(4\,572\,891\) ?}
+
+	\exercice{Arrondis \(4\,867\) à la dizaine près, à la centaine près et au millier près.}
+	\exercice{Arrondis \(26\,349\) au millier près et à la dizaine de milliers près.}
+
+	\exercice{Factorise le nombre 1\,890 en facteurs premiers.}
+	\exercice{Factorise le nombre 4\,800 en facteurs premiers.}
+	
+}
+
+
+\blocSujet{Situer et comparer des nombres entiers sur une droite numérique}{
+	\exercice{Place les nombres suivants sur la droite numérique : \(45\), \(-20\), \(65\), \(-30\), \(10\).
+	\[
+	\begin{tikzpicture}[baseline=-1mm]
+		\draw[->] (0,0)--(8,0);
+		\foreach \x in {0,2,4,6,8} \draw (\x,-0.12)--(\x,0.12);
+		\node[below] at (0,-0.15) {$-100$};
+		\node[below] at (4,-0.15) {$0$};
+		\node[below] at (8,-0.15) {$100$};
+	\end{tikzpicture}
+	\]}
+
+	\exercice{Place les nombres suivants sur la droite numérique : \(12,\ -4,\ 5,\ -9,\ -10,\ -1\).
+	\[
+	\begin{tikzpicture}[baseline=-1mm]
+		\draw[->] (0,0)--(8,0);
+		\foreach \x in {0,2,4,6,8} \draw (\x,-0.12)--(\x,0.12);
+		\node[below] at (0,-0.15) {$-20$};
+		\node[below] at (4,-0.15) {$0$};
+		\node[below] at (8,-0.15) {$20$};
+	\end{tikzpicture}
+	\]}
+
+
+	\exercice{Compare les nombres suivants avec les symboles \(<\), \(>\) ou \(=\).
+	\[
+	34\,982 \,\square\, 34\,928
+	\qquad
+	-7 \,\square\, -12
+	\qquad
+	-3 \,\square\, 2
+	\qquad
+	-4 \,\square\, 4
+	\qquad
+	10 \,\square\, -100
+	\]}
+
+	\exercice{Compare les nombres suivants avec les symboles \(<\), \(>\) ou \(=\).
+	\[
+	-15 \,\square\, -8\,
+	\quad  -2 \,\square\, -20\,
+	\quad  0 \,\square\, -6\,
+    \quad  -2 \,\square\, 1\
+	\]}
+
+	\exercice{Calcule l'écart entre les deux nombres :
+	\[
+	7\text{ et }2
+	\qquad
+	3\text{ et }11
+	\qquad
+	1\text{ et }100
+	\]}
+
+
+	\exercice{Calcule l'écart entre les deux nombres :
+	\[
+	-9\text{ et }-3
+	\qquad
+	-5\text{ et }7
+	\qquad
+	12\text{ et }-18
+	\]}
+}
+
+\blocSujet{Effectuer les quatre opérations avec des entiers}
+{
+	\exercice{Additionne : $123 + 456$.}
+	\exercice{Soustrais : $789 - 321$.}
+	\exercice{Multiplie : $12 \times 15$.}
+	\exercice{Divise : $1\,728 \div 12$.}
+	\exercice{Calcule : $8+(-11)$.}
+	\exercice{Calcule : $(-8)+(-13)$.}
+	\exercice{Calcule : $(-11)+(-4)$.}
+	\exercice{Calcule : $8+(-2)$.}
+	\exercice{Calcule : $(-7)-(-12)$.}
+	\exercice{Calcule : $(-9)\times 6$.}
+	\exercice{Calcule : $(-7)\times(-6)$.}
+	\exercice{Calcule : $(-48)\div(-8)$.}
+	\exercice{Calcule : $(-1\,728)\div(6)$.}
+}
+
+\newpage
+
+\blocSujet{Effectuer des chaînes d'opérations avec des entiers}{
+	\exercicelong{Calcule : \(18 + 6 \times 4 - 10\).}
+	\exercicelong{Calcule : \((45 - 9) \div 6 + 3^2\).}
+	\exercicelong{Calcule : \(24 \div 3 + 5 \times (7 - 2)\).}
+	\exercicelong{Calcule : \(40 - (2 \times (3 + 5)) + 4^2\).}
+	\exercicelong{Calcule : \( -12 + 4\times(-3) - 18\div(-6)\).}
+	\exercicelong{Calcule : \( (-5+9)\times(-4)+2^3\).}
+	\exercicelong{Calcule : \( 30\div(-5)-(-2)\times7+(-3)^2\).}
+	\exercicelong{Calcule : \( (20-(-4))\div(-6)+3\times(-2)^2\).}
+}
+
+\end{document}

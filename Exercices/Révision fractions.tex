@@ -1,0 +1,217 @@
+\documentclass[12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{tikz}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newcommand{\exercice}[1]{%
+	\item #1\par\vspace{1.4cm}%
+}
+
+\newcommand{\exercicelong}[1]{%
+	\item #1\par\vspace{4cm}%
+}
+
+\newcommand{\caseCalcul}[2]{%
+	\parbox[t][3.6cm][t]{7.4cm}{%
+		\textbf{#1}\hspace{0.5cm}\ensuremath{#2}\par\vspace{2cm}%
+	}%
+}
+
+\newcommand{\tableauCalcul}[4]{%
+	\begin{center}
+		\begin{tabular}{|p{7.4cm}|p{7.4cm}|}
+			\hline
+			\caseCalcul{a)}{#1} & \caseCalcul{b)}{#2} \\
+			\hline
+			\caseCalcul{c)}{#3} & \caseCalcul{d)}{#4} \\
+			\hline
+		\end{tabular}
+	\end{center}
+}
+
+
+\newcommand{\blocSujet}[2]{%
+	\section*{#1}%
+	\begin{enumerate}[label=\textbf{\arabic*.}, itemsep=0.8em]
+		#2
+	\end{enumerate}
+}
+
+\begin{document}
+
+\begin{center}
+	{\LARGE\bfseries Révision de mathématiques — secondaire 1}\par
+	\vspace{0.4em}
+	{\large Fractions}\par
+	\vspace{0.4em}
+	Nom : \rule{7cm}{0.4pt}\hfill Date : \rule{3cm}{0.4pt}
+\end{center}
+
+
+\blocSujet{Convertir fractions impropres et nombres fractionnaires}{
+	\exercice{Transforme en nombres fractionnaires et simplifie si possible :
+	\tableauCalcul{\frac{11}{4}}{\frac{17}{5}}{\frac{23}{6}}{\frac{29}{8}}}
+
+	\vspace{-1cm}
+	\exercice{Transforme en fractions impropres :
+	\tableauCalcul{2\frac{3}{7}}{4\frac{1}{5}}{3\frac{5}{6}}{5\frac{3}{4}}}
+
+	\exercice{Complète avec une fraction impropre équivalente :
+	\tableauCalcul{1\frac{2}{3}=\frac{\square}{3}}{2\frac{3}{8}=\frac{\square}{8}}{3\frac{1}{4}=\frac{\square}{4}}{100\frac{2}{7}=\frac{\square}{7}}}
+
+	\exercice{Complète avec une fraction impropre équivalente :
+	\tableauCalcul
+	{\frac{2}{5}=\frac{\square}{35}}
+	{\frac{\square}{34}=\frac{22}{17}}
+	{\frac{\square}{6}=\frac{7}{2}}
+	{\frac{9}{\square}=\frac{27}{36}}}
+}
+
+\newpage
+
+\blocSujet{Additionner, soustraire, multiplier et diviser des fractions}{
+	\exercice{Additionne :
+	\tableauCalcul
+	{\frac{2}{5}+\frac{1}{5}}
+	{\frac{3}{4}+\frac{1}{8}}
+	{\frac{5}{6}+\frac{1}{3}}
+	{\frac{2}{11}+\frac{1}{4}}}
+
+	\exercice{Additionne :
+	\tableauCalcul
+	{1\frac{2}{5}+\frac{3}{10}}
+	{2\frac{1}{4}+1\frac{1}{2}}
+	{5\frac{1}{3}+\frac{2}{9}}
+	{3\frac{3}{8}+\frac{17}{16}}
+	{}}
+
+	\newpage 
+
+	\exercice{Soustrais :
+	\tableauCalcul
+	{\frac{7}{9}-\frac{2}{9}}
+	{\frac{5}{6}-\frac{1}{4}}
+	{2\frac{1}{3}-\frac{5}{6}}
+	{\frac{3}{4}-\frac{5}{8}}}
+
+	\exercice{Multiplie. Simplifie le résultat si possible :
+	\tableauCalcul
+	{\frac{3}{7}\times\frac{2}{5}}
+	{\frac{4}{9}\times\frac{3}{8}}
+	{1\frac{1}{2}\times\frac{2}{3}}
+	{3\frac{1}{4}\times 2\frac{4}{5}}}
+
+	\newpage
+
+	\exercice{Divise. Simplifie le résultat si possible :
+	\tableauCalcul
+	{\frac{5}{6}\div\frac{2}{3}}
+	{\frac{3}{4}\div\frac{5}{8}}
+	{2\frac{1}{4}\div\frac{3}{5}}
+	{7\div 2\frac{3}{4}}
+}
+
+\blocSujet{Situer et comparer des fractions et des nombres fractionnaires}{
+	\exercice{Place les nombres suivants sur la droite numérique :
+	\(\frac{1}{2}\), \(\frac{3}{4}\), \(\frac{5}{4}\), \(1\frac{3}{4}\), \(\frac{7}{4}\).
+
+	\vspace{2cm	}
+	\[
+	\begin{tikzpicture}[baseline=-1mm]
+		\draw[->] (0,0)--(8.5,0);
+		\foreach \x in {0,1,2,3,4,5,6,7,8} \draw (\x,-0.12)--(\x,0.12);
+		\node[below] at (0,-0.15) {$0$};
+		\node[below] at (4,-0.15) {$1$};
+		\node[below] at (8,-0.15) {$2$};
+	\end{tikzpicture}
+	\]}
+
+
+
+	\exercice{Place les nombres suivants sur la droite numérique :
+	\(\frac{3}{2}\), \(\frac{9}{4}\), \(1\frac{1}{4}\), \(2\frac{1}{2}\), \(\frac{11}{4}\).
+
+	\vspace{2cm	}
+	\[
+	\begin{tikzpicture}[baseline=-1mm]
+		\draw[->] (0,0)--(12.5,0);
+		\foreach \x in {0,1,2,3,4,5,6,7,8,9,10,11,12} \draw (\x,-0.12)--(\x,0.12);
+		\node[below] at (0,-0.15) {$0$};
+		\node[below] at (4,-0.15) {$1$};
+		\node[below] at (8,-0.15) {$2$};
+		\node[below] at (12,-0.15) {$3$};
+	\end{tikzpicture}
+	\]}
+
+	\exercice{Compare les nombres suivants avec les symboles \(<\), \(>\) ou \(=\) :
+	\tableauCalcul{\frac{3}{2}\,\square\,1\frac{1}{2}}{\frac{7}{4}\,\square\,1\frac{3}{4}}{2\frac{1}{3}\,\square\,\frac{7}{3}}{}}
+
+	\exercice{Compare les nombres suivants avec les symboles \(<\), \(>\) ou \(=\) :
+	\tableauCalcul{\frac{11}{6}\,\square\,1\frac{5}{6}}{\frac{5}{4}\,\square\,1\frac{1}{3}}{2\frac{3}{5}\,\square\,\frac{13}{5}}{}}
+
+	\exercice{Classe les nombres suivants en ordre croissant :
+	\[
+	\frac{5}{4}
+	\qquad
+	1\frac{1}{2}
+	\qquad
+	\frac{7}{6}
+	\qquad
+	\frac{9}{4}
+	\]}
+
+}
+
+\newpage
+
+\blocSujet{Effectuer des chaînes d'opérations avec des fractions}{
+	\exercicelong{Calcule en respectant l'ordre des opérations :
+	\[
+	\frac{1}{2}+\frac{3}{4}\times\frac{2}{3}
+	\]}
+
+	\exercicelong{Calcule :
+	\[
+	\left(\frac{5}{6}-\frac{1}{3}\right)\div\frac{1}{2}
+	\]}
+
+	\exercicelong{Calcule :
+	\[
+	1\frac{1}{2}+\frac{3}{4}\times\frac{2}{3}
+	\]}
+
+	\exercicelong{Calcule :
+	\[
+	\left(2\frac{1}{4}-\frac{3}{4}\right)\div\frac{3}{2}
+	\]}
+
+	\exercicelong{Calcule :
+	\[
+	\frac{7}{3}-\frac{1}{2}\times\frac{4}{3}
+	\]}
+
+	\exercicelong{Calcule :
+	\[
+	\left(1\frac{2}{5}+\frac{3}{5}\right)\times\frac{5}{4}
+	\]}
+
+	\exercicelong{Calcule :
+	\[
+	\frac{9}{4}\div\frac{3}{2}-\frac{1}{4}
+	\]}
+
+	\exercicelong{Calcule :
+	\[
+	\left(2\frac{1}{2}-\frac{3}{4}\right)\times\frac{4}{7}
+	\]}
+}
+
+\end{document}

@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{tcolorbox}
+
+\tcbuselibrary{skins}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+
+\newtcolorbox{cible}[1]{
+	colback=white,
+	colframe=black,
+	boxrule=0.6pt,
+	arc=0pt,
+	left=3mm,
+	right=3mm,
+	top=2mm,
+	bottom=2mm,
+	before upper={\textbf{#1}\par\smallskip}
+}
+
+\newcommand{\entete}{%
+	\noindent Nom : \rule{6.5cm}{0.4pt}\hfill Groupe : \rule{3cm}{0.4pt}\\[3mm]
+	\noindent\textbf{Évaluation de mathématiques — décembre, partie 2}\\
+	\vspace{2mm}\hrule\vspace{4mm}
+}
+
+\newcommand{\grilleCalcul}[5][2cm]{%
+	\begin{center}
+		\begin{tabular}{|p{6.9cm}|p{6.9cm}|}
+			\hline
+			\rule{0pt}{4mm}\textbf{a)}\quad\ensuremath{#2} &
+			\textbf{b)}\quad\ensuremath{#3} \\[#1]
+			\hline
+			\rule{0pt}{4mm}\textbf{c)}\quad\ensuremath{#4} &
+			\textbf{d)}\quad\ensuremath{#5} \\[#1]
+			\hline
+		\end{tabular}
+	\end{center}
+}
+
+\begin{document}
+
+\entete
+\begin{cible}{Lire, écrire et décomposer les nombres décimaux}
+	1. Décompose chaque nombre en une somme de valeurs de position.
+
+	\vspace{1cm}
+
+	\begin{tabular}{@{}p{0.8cm}p{3cm}p{14cm}@{}}
+		a) & \(7{,}426\) & \rule{12cm}{0.4pt}\\[13mm]
+		b) & \(0{,}603\) & \rule{12cm}{0.4pt}\\[13mm]
+		c) & \(18{,}025\) & \rule{12cm}{0.4pt}\\[13mm]
+		d) & \(4{,}82\) & \rule{12cm}{0.4pt}
+	\end{tabular}
+
+	2. Écris chaque somme sous la forme d'un nombre décimal.
+
+	\vspace{1cm}
+
+
+	\begin{tabular}{@{}p{0.8cm}p{4cm}p{13cm}@{}}
+		a) & \(5+0{,}3+0{,}009\) & \rule{11cm}{0.4pt}\\[13mm]
+		b) & \(8+0{,}07+0{,}004\) & \rule{11cm}{0.4pt}\\[13mm]
+		c) & \(3+0{,}6+0{,}02\) & \rule{11cm}{0.4pt}\\[13mm]
+		d) & \(12+0{,}005\) & \rule{11cm}{0.4pt}
+	\end{tabular}
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Additionner, soustraire et multiplier des nombres décimaux}
+	3. Effectue les opérations suivantes.
+
+	\begin{center}
+	\begin{tabular}{|p{6.9cm}|p{6.9cm}|}
+		\hline
+		\textbf{a)}\quad\(14{,}36+2{,}8\) & \textbf{b)}\quad\(18{,}5\div5\) \\[1.5cm]
+		\hline
+		\textbf{c)}\quad\(18{,}4-6{,}73\) & \textbf{d)}\quad\(12-5{,}286\) \\[1.5cm]
+		\hline
+		\textbf{e)}\quad\(25{,}2\div0{,}6\) & \textbf{f)}\quad\(3{,}2\times5\) \\[1.5cm]
+		\hline
+		\textbf{g)}\quad\(0{,}45\times0{,}7\) & \textbf{h)}\quad\(2{,}08\times2{,}5\) \\[1.5cm]
+		\hline
+	\end{tabular}
+	\end{center}
+
+	4. Arrondis chaque nombre décimal à la précision demandée.
+
+	\vspace{1cm}
+
+	\begin{tabular}{@{}p{0.8cm}p{5.5cm}p{12cm}@{}}
+		a) & \(42{,}736\) à l'unité près & \rule{10cm}{0.4pt}\\[13mm]
+		b) & \(9{,}458\) au dixième près & \rule{10cm}{0.4pt}\\[13mm]
+		c) & \(3{,}246\) au centième près & \rule{10cm}{0.4pt}\\[13mm]
+		d) & \(81{,}952\) au dixième près & \rule{10cm}{0.4pt}
+	\end{tabular}
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Convertir entre fractions et nombres décimaux}
+	5. Écris chaque fraction ou nombre fractionnaire sous forme décimale.
+	\grilleCalcul[1.6cm]{\dfrac{7}{10}}{\dfrac{23}{100}}{\dfrac{375}{1000}}{3\dfrac{1}{4}}
+
+	\vspace{1cm}
+
+	6. Écris chaque nombre décimal sous forme de fraction ou de nombre fractionnaire. Simplifie si possible.
+	\grilleCalcul[1.6cm]{0{,}8}{0{,}35}{0{,}006}{2{,}125}
+
+	\vspace{1cm}
+
+
+	7. Convertis en fractions ou nombres fractionnaires et simplifie.
+	\grilleCalcul[1.6cm]{3{,}6}{0{,}375}{4{,}08}{6{,}875}
+\end{cible}
+
+%\entete
+\begin{cible}{Convertir des fractions en pourcentages et calculer un pourcentage}
+	8. Convertis chaque fraction ou nombre fractionnaire en pourcentage.
+	\grilleCalcul[2cm]{\dfrac{1}{4}}{\dfrac{3}{5}}{1\dfrac{1}{2}}{2\dfrac{3}{10}}
+
+	\vspace{1cm}
+
+
+	9. Calcule chaque pourcentage.
+	\grilleCalcul[2cm]{40\%\text{ de }25}{20\%\text{ de }75}{35\%\text{ de }80}{15\%\text{ de }120}
+\end{cible}
+
+%\entete
+\begin{cible}{Calculer des taxes et des rabais}
+	10. Un jeu coûte \(55~\$\) avant taxes. Le taux de taxe est de \(5\%\). Calcule le montant des taxes, puis le prix total.
+	\vspace{2.5cm}
+
+	11. Une paire de souliers coûte \(96~\$\). Elle est en rabais de \(25\%\). Calcule le montant du rabais, puis le prix à payer.
+	\vspace{2.5cm}
+\end{cible}
+
+\end{document}

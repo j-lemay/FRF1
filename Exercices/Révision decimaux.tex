@@ -1,0 +1,175 @@
+\documentclass[12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{tikz}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newcommand{\exercice}[1]{%
+	\item #1\par\vspace{1.4cm}%
+}
+
+\newcommand{\exercicelong}[1]{%
+	\item #1\par\vspace{4cm}%
+}
+
+\newcommand{\caseCalcul}[2]{%
+	\parbox[t][3.6cm][t]{7cm}{%
+		\textbf{#1}\hspace{0.5cm}\ensuremath{#2}\par\vspace{2cm}%
+	}%
+}
+
+\newcommand{\tableauCalcul}[4]{%
+	\begin{center}
+		\begin{tabular}{|p{7cm}|p{7cm}|}
+			\hline
+			\caseCalcul{a)}{#1} & \caseCalcul{b)}{#2} \\
+			\hline
+			\caseCalcul{c)}{#3} & \caseCalcul{d)}{#4} \\
+			\hline
+		\end{tabular}
+	\end{center}
+}
+
+\newcommand{\blocSujet}[2]{%
+	\section*{#1}%
+	\begin{enumerate}[label=\textbf{\arabic*.}, itemsep=0.8em]
+		#2
+	\end{enumerate}
+}
+
+\begin{document}
+
+\begin{center}
+	{\LARGE\bfseries Révision de mathématiques — secondaire 1}\par
+	\vspace{0.4em}
+	{\large Nombres décimaux}\par
+	\vspace{0.4em}
+	Nom : \rule{7cm}{0.4pt}\hfill Date : \rule{3cm}{0.4pt}
+\end{center}
+
+
+\blocSujet{Lire, écrire et décomposer les nombres décimaux}{
+	\exercice{Nomme la position du chiffre souligné : dixième, centième ou millième.
+	\tableauCalcul
+	{2{,}\underline{4}75}
+	{8{,}3\underline{1}6}
+	{0{,}02\underline{8}}
+	{14{,}\underline{6}09}}
+
+	\exercice{Indique la valeur du chiffre souligné.
+	\tableauCalcul
+	{4{,}\underline{3}25}
+	{12{,}0\underline{6}8}
+	{0{,}00\underline{9}}
+	{7{,}51\underline{4}}}
+
+	\exercice{Décompose chaque nombre en une somme de valeurs de position.
+	\tableauCalcul
+	{3{,}582}
+	{0{,}407}
+	{12{,}036}
+	{5{,}91}}
+
+	\exercice{Écris chaque somme sous la forme d'un nombre décimal.
+	\tableauCalcul
+	{4+0{,}2+0{,}006}
+	{7+0{,}03+0{,}008}
+	{2+0{,}5+0{,}04}
+	{10+0{,}007}}
+}
+
+\newpage
+
+\blocSujet{Additionner, soustraire et multiplier des nombres décimaux}{
+	\exercice{Additionne.
+	\tableauCalcul
+	{12{,}45+3{,}7}
+	{8{,}006+0{,}94}
+	{15{,}8+2{,}35}
+	{0{,}726+1{,}4}}
+
+	\exercice{Soustrais.
+	\tableauCalcul
+	{20{,}5-7{,}86}
+	{9-3{,}475}
+	{5{,}03-2{,}8}
+	{14{,}02-6{,}7}}
+
+	\exercice{Multiplie.
+	\tableauCalcul
+	{2{,}4\times3}
+	{0{,}35\times0{,}6}
+	{4{,}25\times1{,}2}
+	{3{,}06\times2{,}5}}
+}
+
+\newpage
+
+\blocSujet{Convertir entre fractions et nombres décimaux}{
+	\exercice{Écris chaque fraction ou nombre fractionnaire sous forme décimale.
+	\tableauCalcul
+	{\frac{3}{10}}
+	{\frac{17}{100}}
+	{\frac{125}{1000}}
+	{2\frac{3}{4}}}
+
+	\exercice{Écris chaque nombre décimal sous forme de fraction ou de nombre fractionnaire. Simplifie si possible.
+	\tableauCalcul
+	{0{,}6}
+	{0{,}45}
+	{0{,}008}
+	{1{,}375}}
+
+	\exercice{Convertis en nombres décimaux.
+	\tableauCalcul
+	{\frac{4}{5}}
+	{\frac{7}{20}}
+	{1\frac{7}{25}}
+	{3\frac{3}{8}}}
+
+	\exercice{Convertis en fractions ou nombres fractionnaires et simplifie.
+	\tableauCalcul
+	{2{,}4}
+	{0{,}125}
+	{3{,}06}
+	{5{,}625}}
+}
+
+\newpage
+
+\blocSujet{Convertir des fractions en pourcentages et calculer un pourcentage}{
+	\exercice{Convertis chaque fraction ou nombre fractionnaire en pourcentage.
+	\tableauCalcul
+	{\frac{1}{2}}
+	{\frac{3}{4}}
+	{1\frac{1}{4}}
+	{2\frac{1}{2}}}
+
+	\exercice{Calcule.
+	\tableauCalcul
+	{30\%\text{ de }12}
+	{25\%\text{ de }48}
+	{15\%\text{ de }80}
+	{10\%\text{ de }60}}
+}
+
+\newpage
+
+\blocSujet{Calculer des taxes et des rabais}{
+	\exercicelong{Un jeu coûte \(40~\$\) avant taxes. Le taux de taxe est de \(5\%\). Calcule le montant des taxes, puis le prix total.}
+
+	\exercicelong{Un casque coûte \(60~\$\) avant taxes. Le taux de taxe est de \(10\%\). Calcule le montant des taxes, puis le prix total.}
+
+	\exercicelong{Un chandail coûte \(50~\$\). Il est en rabais de \(20\%\). Calcule le montant du rabais, puis le prix après rabais.}
+
+	\exercicelong{Une paire de chaussures coûte \(80~\$\). Elle est en rabais de \(25\%\). Calcule le montant du rabais, puis le prix à payer.}
+}
+
+\end{document}

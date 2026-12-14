@@ -1,0 +1,319 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usepackage{tcolorbox}
+
+\tcbuselibrary{skins}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+
+\newtcolorbox{cible}[1]{
+	colback=white,
+	colframe=black,
+	boxrule=0.6pt,
+	arc=0pt,
+	left=3mm,
+	right=3mm,
+	top=2mm,
+	bottom=2mm,
+	before upper={\textbf{#1}\par\smallskip}
+}
+
+\newcommand{\entete}{%
+	\noindent Nom : \rule{6.5cm}{0.4pt}\hfill Groupe : \rule{3cm}{0.4pt}\\[3mm]
+	\noindent\textbf{Évaluation de mathématiques — décembre, partie 1}\\
+	\vspace{2mm}\hrule\vspace{4mm}
+}
+
+\newcommand{\grilleCalcul}[5][2cm]{%
+	\begin{center}
+		\begin{tabular}{|p{6.9cm}|p{6.9cm}|}
+			\hline
+			\rule{0pt}{4mm}\textbf{a)}\quad\ensuremath{#2} &
+			\textbf{b)}\quad\ensuremath{#3} \\[#1]
+			\hline
+			\rule{0pt}{4mm}\textbf{c)}\quad\ensuremath{#4} &
+			\textbf{d)}\quad\ensuremath{#5} \\[#1]
+			\hline
+		\end{tabular}
+	\end{center}
+}
+
+\begin{document}
+
+\entete
+\begin{cible}{Lire, écrire et décomposer les nombres entiers}
+	1. \textbf{Vocabulaire —} Écris en lettres les nombres suivants.
+
+	\vspace{1cm}
+	\par\
+	\begin{tabular}{@{}p{0.8cm}p{2.5cm}p{15cm}@{}}
+		a) & \(217\,536\) & \rule{10cm}{0.4pt}\\[13mm]
+		b) & \(11\,043\) & \rule{10cm}{0.4pt}
+	\end{tabular}
+
+	\vspace{1cm}
+	2. Décompose les nombres suivants en utilisant les puissances de \(10\).
+
+	\vspace{1cm}
+
+	\begin{tabular}{@{}p{0.8cm}p{2.5cm}p{18cm}@{}}
+		a) & 810\,412 & \rule{10cm}{0.4pt}\\[13mm]
+		b) & {11\,122\,000} & \rule{10cm}{0.4pt}
+	\end{tabular}
+
+    \vspace{1cm}
+
+	3. Quelle est la valeur du chiffre \(7\) dans chaque nombre?
+	
+	\vspace{1cm}
+
+	\begin{tabular}{@{}p{0.8cm}p{2.5cm}p{18cm}@{}}
+		a) & \(5\,752\,188\) : & \rule{5cm}{0.4pt} \\[13mm]
+		b) & \(11\,537\,891\) : & \rule{5cm}{0.4pt}	\\[13mm] 	
+		c) & \(9\,000\,700\) : & \rule{5cm}{0.4pt} \\[13mm] 	
+		d) & \(1\,082\,007\) : & \rule{5cm}{0.4pt} \\[13mm] 	
+	\end{tabular}
+
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Arrondir et factoriser les nombres entiers}
+	4. Arrondis chaque nombre aux précisions demandées.
+    
+	\vspace{1cm}
+	
+	\par\smallskip
+	\begin{tabular}{@{}p{0.8cm}p{7.5cm}p{10cm}@{}}
+		a) & \(1\,123\) à la dizaine près. & \rule{5cm}{0.4pt}\\[12mm]
+		b) & \(26\,555\) au millier près. & \rule{5cm}{0.4pt}\\[12mm]
+		c) & \(193\,762\) à l'unité de mille près. & \rule{5cm}{0.4pt}\\[12mm]
+		d) & \(4\,989\,654\) à la centaine près. & \rule{5cm}{0.4pt}\\[12mm]
+	\end{tabular}
+
+	\vspace{5mm}
+	5. Factorise chaque nombre en facteurs premiers. Montre tes calculs.
+
+		\vspace{1cm}
+
+
+	\par\smallskip
+	\begin{tabular}{@{}p{0.8cm}p{7.5cm}p{10cm}@{}}
+		a) & \(48\)  & \rule{5cm}{0.4pt}\\[25mm]
+		b) & \(1\,323\)  & \rule{5cm}{0.4pt}\\[45mm]
+		c) & \(99\,000\)  & \rule{5cm}{0.4pt}\\[45mm]
+	\end{tabular}
+
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Situer, comparer et calculer des écarts entre entiers}
+	6. Place les nombres suivants sur la droite numérique : \(25,\ -75,\ 75,\ -50,\).
+
+	\vspace{1cm}
+
+	\begin{center}
+		\begin{tikzpicture}
+			\draw[->] (0,0)--(14,0);
+			\foreach \x in {0,2,4,6,8,10,12,14} \draw (\x,-0.12)--(\x,0.12);
+			\node[below] at (0,-0.15) {$-100$};
+			\node[below] at (7,-0.15) {$0$};
+			\node[below] at (14,-0.15) {$100$};
+		\end{tikzpicture}
+	\end{center}
+
+	\vspace{3cm}
+	7. Écris la valeur des points \(A\), \(B\), \(C\) et \(D\).
+
+	\begin{center}
+		\begin{tikzpicture}[x=1.1cm]
+			\draw[->] (0,0)--(10.4,0);
+			\foreach \x in {0,1,2,3,4,5,6,7,8,9,10} \draw (\x,-0.12)--(\x,0.12);
+			\node[below] at (0,-0.15) {$-15$};
+			\node[below] at (5,-0.15) {$0$};
+			\node[below] at (10,-0.15) {$15$};
+			\foreach \x/\lettre in {2/A,4/B,7/C,9/D} {
+				\fill (\x,0) circle (2pt);
+				\node[above] at (\x,0.15) {$\lettre$};
+			}
+		\end{tikzpicture}
+	\end{center}
+
+
+	\vspace{3cm}
+	8. Calcule l'écart entre chaque paire de nombres.
+    \vspace{1cm}
+	%\grilleCalcul[1.4cm]{\(10\) et \(22\) }{\(-9\) et \(25\)}{\(131\) et \(145\) }{\(-11\) et \(-15\)}
+	\grilleCalcul[1.4cm]{10 \text{ et } 22 }{-9 \text{ et } 25}{131 \text{ et } 145 }{-11 \text{ et } 15}
+
+
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Effectuer les opérations et les chaînes d'opérations avec des entiers}
+	9. Effectue les opérations.
+	\grilleCalcul[1.4cm]{-8+6}{-15+(-17)}{25-32}{100+(-45)}
+
+	\vspace{2mm}
+	10. Effectue les opérations.
+	\grilleCalcul[1.2cm]{(-6)\times5}{(11)\times-15}{-100\div (-2)}{56\div(-8)}
+
+	\vspace{2mm}
+	11. Calcule en respectant l'ordre des opérations. Montre tes étapes.
+	\grilleCalcul[1.4cm]{18+6\times4-10}{(45-9)\div6+3^2}{-12+4\times(-3)-18\div(-6)}{(20-(-4))\div(-6)+3\times(-2)^2}
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Lire, écrire et transformer les fractions}
+	12. \textbf{Vocabulaire —} Nomme les fractions suivantes en mots : 
+	\vspace{1cm}
+	
+	\par\smallskip
+	\begin{tabular}{@{}p{0.8cm}p{2.5cm}p{7cm}@{}}
+		a) & $\dfrac{3}{7}$ & \rule{10cm}{0.4pt}\\[12mm]
+		b) & $\dfrac{1}{2}$ & \rule{10cm}{0.4pt}\\[12mm]
+		c) & $\dfrac{2}{3}$ & \rule{10cm}{0.4pt}\\[12mm]
+	    d) & $\dfrac{5}{4}$ & \rule{10cm}{0.4pt}\\[12mm]
+	\end{tabular}
+
+	\vspace{2mm}
+	13. Transforme chaque fraction impropre en nombre fractionnaire.
+	\grilleCalcul[1.3cm]{\dfrac{15}{3}}{\dfrac{27}{2}}{\dfrac{14}{7}}{\dfrac{28}{9}}
+
+	\vspace{2mm}
+	14. Transforme chaque nombre fractionnaire en fraction impropre.
+	\grilleCalcul[1.3cm]{3\dfrac{2}{7}}{1\dfrac{4}{5}}{6\dfrac{3}{5}}{7\dfrac{1}{8}}
+
+	\vspace{2mm}
+	15. Complète pour obtenir des fractions équivalentes.
+	\grilleCalcul[0.9cm]
+	{\dfrac{4}{5}=\dfrac{\square}{20}}
+	{\dfrac{1}{2}=\dfrac{14}{\square}}
+	{\dfrac{8}{6}=\dfrac{\square}{3}}
+	{\dfrac{7}{\square}=\dfrac{28}{36}}
+\end{cible}
+
+\newpage
+
+\entete
+\begin{cible}{Additionner et soustraire des fractions}
+	16. Effectue les opérations.
+	\grilleCalcul[3.1cm]
+	{\dfrac{3}{4}+\dfrac{1}{8}}
+	{\dfrac{5}{6}-\dfrac{1}{4}}
+	{2\dfrac{1}{3}-\dfrac{5}{6}}
+	{2\dfrac{1}{4}+1\dfrac{1}{2}}
+
+	17. Effectue les opérations. Simplifie les résultats si possible.
+	\grilleCalcul[2.3cm]
+	{\dfrac{1}{4}\times\dfrac{1}{8}}
+	{\dfrac{1}{2}\div\dfrac{3}{8}}
+	{\dfrac{5}{6}\div\dfrac{2}{3}}
+	{2\dfrac{2}{5}\times\dfrac{3}{5}}
+
+
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Multiplier, diviser, comparer et ordonner des fractions}
+
+	\vspace{2mm}
+	18. Compare avec \(<\), \(>\) ou \(=\).
+	\grilleCalcul[0.8cm]
+	{\dfrac{1}{2}\ \square\ \dfrac{11}{20}}
+	{\dfrac{3}{4}\ \square\ \dfrac{10}{12}}
+	{\dfrac{7}{3}\ \square\ 2\dfrac{1}{3}}
+	{\dfrac{2}{5}\ \square\ \dfrac{2}{6}}
+
+
+	\vspace{2mm}
+	19. Classe les nombres en ordre croissant.
+
+		
+	\begin{center}
+		$\dfrac{3}{2}$ \hspace{8mm}  $1\frac{1}{4}$ \hspace{8mm}  $\dfrac{1}{8}$ \hspace{8mm} $\dfrac{5}{4}$ \hspace{8mm}  $\dfrac{5}{2}$.
+
+	\end{center}
+
+	\vspace{2cm}
+	
+	\rule{13cm}{0.4pt}
+
+
+	\vspace{1cm}
+
+	20. Place les nombres suivants sur la droite numérique : \\
+	
+	\begin{center}
+		$\dfrac{1}{2}$ \hspace{8mm}  $2\frac{3}{4}$ \hspace{8mm}  $1\frac{3}{4}$ \hspace{8mm} $\dfrac{1}{4}$ \hspace{8mm}  $\dfrac{5}{2}$.
+
+	\end{center}
+
+	\vspace{12mm}
+	\begin{center}
+		\begin{tikzpicture}
+			\draw[->] (0,0)--(12.5,0);
+			\foreach \x in {0,1,2,3,4,5,6,7,8,9,10,11,12} \draw (\x,-0.12)--(\x,0.12);
+			\node[below] at (0,-0.15) {$0$};
+			\node[below] at (4,-0.15) {$1$};
+			\node[below] at (8,-0.15) {$2$};
+			\node[below] at (12,-0.15) {$3$};
+		\end{tikzpicture}
+	\end{center}
+\end{cible}
+
+\newpage
+
+%\entete
+\begin{cible}{Situer et calculer des chaînes d'opérations avec des fractions}
+
+\vspace{2mm}
+	21. Classe les nombres en ordre croissant.
+
+		
+	\begin{center}
+		$5$ \hspace{8mm}  $-6$ \hspace{8mm}  $-4\frac{1}{8}$ \hspace{8mm} $\dfrac{21}{4}$ \hspace{8mm}  $-\dfrac{13}{2}$.
+
+	\end{center}
+
+	\vspace{2cm}
+
+		\rule{13cm}{0.4pt}
+
+
+	\vspace{1cm}
+	
+
+
+	\vspace{5mm}
+	22. Calcule en respectant l'ordre des opérations. Montre tes étapes.
+		\vspace{1cm}
+
+	\par\smallskip
+	\begin{tabular}{@{}p{0.8cm}p{7.5cm}p{10cm}@{}}
+		a) & $\left(\dfrac{1}{3}+\dfrac{1}{4}\right)\times\dfrac{2}{3}$  & \\[55mm]
+		b) & $1\dfrac{1}{2}+\dfrac{3}{4}\times\dfrac{2}{3}$  & \\[55mm]
+		%c) & \left(\dfrac{7}{3}-\dfrac{1}{2}\right)\times\dfrac{4}{3}  & \\[45mm]
+	\end{tabular}
+
+
+\end{cible}
+
+\end{document}
